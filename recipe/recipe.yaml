@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: icepapcms
-  version: "4.2.1"
+  version: "4.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/icepapcms-${{ version }}.tar.gz
-  sha256: a247c48885872e811880afb1b23099a001eefcf8391a987d34ca39eef96221c8
+  sha256: f98429a6b03962dce2139bd9b8466e7f7bb1ce2e81754802824dbba4d4391cc2
 
 build:
   number: 0
