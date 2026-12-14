@@ -37,8 +37,6 @@ requirements:
     - python >=${{ python_min }}
     - pyyaml
     - storm >=0.23
-    # for pkg_resources
-    - setuptools <81
 
 tests:
   - python:
@@ -48,7 +46,9 @@ tests:
         - icepapcms.gui.icepapcms
         - icepapcms.gui.ipapconsole
         - icepapcms.lib
-      python_version: ["${{ python_min }}.*", "3.*"]
+      python_version:
+        - ${{ python_min }}.*
+        - 3.*
       pip_check: true
   - script:
       - icepapcms --help
